@@ -1,0 +1,77 @@
+date,bbgticker,constituentname,price,numofshares,industry,supersector
+2026-01-01,2330 TT,Taiwan Semiconductor Manufacturing Co Ltd,522.0,23909.59,Information Technology,Technology
+2026-01-02,2317 TT,Hon Hai Precision Industry Co Ltd,104.0,11317.347,Information Technology,Technology
+2026-01-03,2454 TT,MediaTek Inc,737.0,1370.646,Information Technology,Technology
+2026-01-04,2382 TT,Quanta Computer Inc,230.0,2640.866,Information Technology,Technology
+2026-01-05,2308 TT,Delta Electronics Inc,323.0,1811.781,Information Technology,Industrial Goods and Services
+2026-01-06,2303 TT,United Microelectronics Corp,44.4,10907.703,Information Technology,Technology
+2026-01-07,2412 TT,Chunghwa Telecom Co Ltd,116.5,4071.495,Communication Services,Telecommunications
+2026-01-08,2881 TT,Fubon Financial Holding Co Ltd,60.6,7389.45585,Financials,Insurance
+2026-01-09,2891 TT,CTBC Financial Holding Co Ltd,24.4,17242.699,Financials,Banks
+2026-01-10,3711 TT,ASE Technology Holding Co Ltd,109.5,3650.638,Information Technology,Technology
+2026-01-11,2886 TT,Mega Financial Holding Co Ltd,37.7,10356.003504,Financials,Banks
+2026-01-12,2882 TT,Cathay Financial Holding Co Ltd,44.6,8285.66,Financials,Insurance
+2026-01-13,1301 TT,Formosa Plastics Corp      ,79.8,4577.862,Materials,Industrial Goods and Services
+2026-01-14,2884 TT,E.Sun Financial Holding Co Ltd,24.15,13876.863853,Financials,Banks
+2026-01-15,1216 TT,Uni-President Enterprises Corp,70.3,4696.753,Consumer Staples,"Food, Beverage and Tobacco"
+2026-01-16,1303 TT,Nan Ya Plastics Corp,66.6,4718.367,Materials,Chemicals
+2026-01-17,2885 TT,Yuanta Financial Holding Co Ltd,25.15,11813.902695,Financials,Financial Services
+2026-01-18,2002 TT,China Steel Corp,25.45,11303.119,Materials,Basic Resources
+2026-01-19,2892 TT,First Financial Holding Co Ltd,26.5,10629.18182,Financials,Banks
+2026-01-20,3231 TT,Wistron Corp,103.0,2671.51,Information Technology,Technology
+2026-01-21,5871 TT,Chailease Holding Co Ltd,184.0,1488.2412,Financials,Financial Services
+2026-01-22,2301 TT,Lite-On Technology Corp,120.0,2109.502,Information Technology,Technology
+2026-01-23,5880 TT,Taiwan Cooperative Financial Holding Co Ltd,25.5,9661.4595,Financials,Banks
+2026-01-24,3034 TT,Novatek Microelectronics Corp,-429.5,557.944,Information Technology,Technology
+2026-01-25,2357 TT,Asustek Computer Inc,-364.0,634.564,Information Technology,Technology
+2026-01-26,2345 TT,Accton Technology Corp,-486.5,470.523,Information Technology,Telecommunications
+2026-01-27,1101 TT,Taiwan Cement Corp,-33.05,6524.952,Materials,Construction and Materials
+2026-01-28,3037 TT,Unimicron Technology Corp,-173.5,1193.842,Information Technology,Technology
+2026-01-29,3045 TT,Taiwan Mobile Co Ltd,93.9,2203.517,Communication Services,Telecommunications
+2026-01-30,2887 TT,Taishin Financial Holding Co Ltd,17.9,11558.713,Financials,Banks
+2026-01-31,1326 TT,Formosa Chemicals & Fibre Corp,61.7,3199.966,Materials,Chemicals
+2026-02-01,2880 TT,Hua Nan Financial Holdings Co Ltd,20.5,9396.189,Financials,Banks
+2026-02-02,3008 TT,Largan Precision Co Ltd,2105.0,91.377,Information Technology,Technology
+2026-02-03,2890 TT,SinoPac Financial Holdings Co Ltd,17.4,10576.04952,Financials,Banks
+2026-02-04,2883 TT,China Development Financial Holding Corp,11.75,15418.626,Financials,Insurance
+2026-02-05,3661 TT,Alchip Technologies Ltd,2635.0,68.649,Information Technology,Technology
+2026-02-06,2207 TT,Hotai Motor Co Ltd,649.0,268.8057,Consumer Discretionary,Retail
+2026-02-07,2603 TT,Evergreen Marine Corp Taiwan Ltd,116.0,1490.894,Industrials,Industrial Goods and Services
+2026-02-08,5876 TT,Shanghai Commercial & Savings Bank Ltd/The,428500.0,3982.44,Financials,Banks
+2026-02-09,2395 TT,Advantech Co Ltd,3465000.0,469.665,Information Technology,Technology
+2026-02-10,2379 TT,Realtek Semiconductor Corp,392.5,414.26,Information Technology,Technology
+2026-02-11,2376 TT,Gigabyte Technology Co Ltd,284.5,538.445,Information Technology,Technology
+2026-02-12,2327 TT,Yageo Corp,523.0,288.38,Information Technology,Technology
+2026-02-13,4904 TT,Far EasTone Telecommunications Co Ltd,72.4,1860.926,Communication Services,Telecommunications
+2026-02-14,8069 TT,E Ink Holdings Inc,178.5,751.257,Information Technology,Technology
+2026-02-15,2912 TT,President Chain Store Corp,263.0,505.969,Consumer Staples,"Personal Care, Drug and Grocery Stores"
+2026-02-16,3529 TT,eMemory Technology Inc,1980.0,65.349,Information Technology,Technology
+2026-02-17,4938 TT,Pegatron Corp,76.3,1694.714,Information Technology,Technology
+2026-02-18,2324 TT,Compal Electronics Inc,31.0,4124.535,*None*,Technology
+2026-02-19,1590 TT,Airtac International Group,991.0,128.628,*NaN*,Industrial Goods and Services
+2026-02-20,2356 TT,Inventec Corp,48.85,2513.027,*N/A*,Technology
+2026-02-21,2888 TT,Shin Kong Financial Holding Co Ltd,9.17,13193.314,Financials,
+2026-02-22,3443 TT,Global Unichip Corp,1360.0,83.114,Information Technology,
+2026-02-23,6669 TT,Wiwynn Corp,1470.0,76.347,Information Technology,
+2026-02-24,2377 TT,Micro-Star International Co Ltd,167.0,669.32,Information Technology,Technology
+2026-02-25,2474 TT,Catcher Technology Co Ltd,181.5,600.274,Information Technology,Technology
+2026-02-26,3481 TT,Innolux Corp,13.2,8249.4466,Information Technology,Technology
+2026-02-27,2609 TT,Yang Ming Marine Transport Corp,45.9,2350.364,Industrials,Industrial Goods and Services
+2026-03-01,2618 TT,Eva Airways Corp,30.0,3479.287,Industrials,Travel and Leisure
+2026-03-02,6409 TT,Voltronic Power Technology Corp,1545.0,64.859,Industrials,Technology
+2026-03-03,6415 TT,Silergy Corp,306.0,325.809,Information Technology,Technology
+2026-03-04,2409 TT,AUO Corp,16.4,5869.523,Information Technology,Technology
+2026-03-05,6488 TT,Globalwafers Co Ltd,462.0,198.979,Information Technology,Technology
+2026-03-06,1476 TT,Eclat Textile Co Ltd,490.0,185.566,Consumer Discretionary,Consumer Products and Services
+2026-03-07,6505 TT,Formosa Petrochemical Corp,79.5,1140.17,Energy,Energy
+2026-03-08,9910 TT,Feng TAY Enterprise Co Ltd,186.5,478.96352,Consumer Discretionary,Consumer Products and Services
+2026-03-09,1605 TT,Walsin Lihwa Corp,36.75,2421.792,Industrials,Industrial Goods and Services
+2026-03-10,1102 TT,Asia Cement Corp,39.8,2227.552,Materials,Construction and Materials
+2026-03-11,6446 TT,PharmaEssentia Corp,336.0,249.096,Health Care,Health Care
+2026-03-12,2347 TT,    Synnex Technology International Corp,63.2,1261.221,Information Technology,Technology
+2026-03-13,6770 TT,    Powerchip Semiconductor Manufacturing Corp,26.4,2993.154,Information Technology,Technology
+2026-03-17,2105 TT,Cheng Shin Rubber Industry Co Ltd,42.45,1795.092,Consumer Discretionary,Automobiles and Parts
+2026-03-18,2834 TT,Taiwan Business Bank,13.15,5709.55776,Financials,Banks
+2026-03-19,2615 TT,Wan Hai Lines Ltd,48.4,1534.557,Industrials,Industrial Goods and Services
+2026-03-20,2610 TT,China Airlines Ltd,21.7,3384.305,Industrials,Travel and Leisure
+2026-03-21,2344 TT,Winbond Electronics Corp,25.75,2706.407,Information Technology,Technology
